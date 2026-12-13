@@ -4,10 +4,10 @@ O paciente compra um **pacote de sessões antecipadamente** e vai usando os cré
 
 ## Como configurar
 
-Ao [criar o contrato](/contratos/), escolha o tipo **Sessões Pré-pagas** e defina:
+No [cadastro do paciente](/pacientes/cadastrar), escolha **Pré-pago** (nas listas ele aparece como **Sessões Pré-pagas**) e defina:
 
-- **Valor por Sessão (R$)**
-- **Total de Sessões Pré-pagas** — o tamanho do pacote
+- **Valor de cada sessão do bloco (R$)**
+- **Nº de sessões** — o tamanho do pacote
 
 ## Passo essencial: gerar o débito do pacote
 

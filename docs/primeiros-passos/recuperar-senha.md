@@ -6,6 +6,9 @@ Esqueceu a senha? Sem problema — você redefine em três passos.
 
 1. Na tela de entrada, clique em **Esqueceu a senha?**
 2. Digite o **e-mail** da sua conta e clique em **Enviar instruções**.
+
+   ![Tela Recuperar senha](/img/comum/recuperar-senha.png)
+
 3. Abra o e-mail que você recebeu e clique no link. Na página que abrir, digite a **Nova senha** (mínimo 12 caracteres), confirme e clique em **Redefinir senha**.
 
 Ao ver a mensagem **"Senha redefinida!"**, clique em **Ir para o login** e entre com a nova senha.

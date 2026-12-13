@@ -2,10 +2,13 @@
 
 Em **Configurações**, o primeiro cartão é o seu perfil profissional.
 
+![Página Configurações](/img/pessoal/configuracoes.png)
+
 ## Campos do perfil
 
 - **Nome** e **Sobrenome**
-- **CRP** — seu registro profissional (ex.: 06/112345). Ele aparece no menu lateral e pode ser inserido nos [documentos](/documentos/editor) pelo menu "/" (grupo **Meus dados**).
+- **CPF** — necessário para assinar planos pagos e comprar créditos
+- **CRP** — seu registro profissional (ex.: 06/112345). Pode ser inserido nos [documentos](/documentos/editor) pelo menu "/" (grupo **Meus dados**).
 - **Telefone**
 - **E-mail** — é o seu login e não pode ser alterado por aqui
 - **Plano** — mostra seu plano atual, com o atalho **Gerenciar assinatura** para a área de [Assinatura](/assinatura/)
@@ -33,6 +36,16 @@ O fuso horário escolhido é usado em todo o Zenna:
 
 ::: info Ao trocar de fuso, os horários locais são preservados
 Se você alterar o fuso horário, as suas sessões futuras **continuam no mesmo horário local**: uma sessão marcada para as 09:00 segue às 09:00 no novo fuso. Sessões que já aconteceram não são alteradas.
+:::
+
+## Atende em equipe?
+
+No consultório pessoal, a página Configurações mostra o cartão **Atende em equipe?**, com o botão **Criar clínica**. Veja [Criar uma clínica](/clinica/criar-clinica).
+
+![Cartão Atende em equipe?](/img/pessoal/configuracoes-atende-em-equipe.png)
+
+::: tip Na clínica
+Estando numa clínica, o topo da página diz "Você está em …": o perfil e os dados bancários são seus; os tipos de sessão são da clínica. Aparecem também atalhos (**Dados da clínica**, **Membros**, **Salas**, **Meus horários na clínica**) e o botão **Sair da clínica**. O fuso da agenda da clínica é o da clínica, não o do seu perfil.
 :::
 
 ## Veja também

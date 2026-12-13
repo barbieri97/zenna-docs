@@ -4,10 +4,9 @@ O paciente paga um **valor fixo por mês**, com um número combinado de sessões
 
 ## Como configurar
 
-Ao [criar o contrato](/contratos/), escolha o tipo **Mensalidade** e defina:
+No [cadastro do paciente](/pacientes/cadastrar), escolha **Mensal** (nas listas ele aparece como **Mensalidade**) e defina o **Valor da mensalidade (R$)**.
 
-- **Mensalidade (R$)** — o valor fixo do mês
-- **Sessões/Mês** — quantas sessões estão incluídas
+(No formulário do menu **Contratos**, você também informa **Sessões/Mês**, quantas sessões estão incluídas.)
 
 ## Como a cobrança funciona
 

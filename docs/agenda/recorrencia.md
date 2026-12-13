@@ -21,7 +21,7 @@ Para séries recorrentes, defina o fim de **uma** destas duas formas:
 - **Número de sessões** — quantas sessões a série terá.
 
 ::: warning Contratos pré-pagos exigem um limite
-Em contratos de [Sessões Pré-pagas](/contratos/sessoes-pre-pagas), a série **precisa** ter data final ou número de sessões — porque cada sessão da série consome um crédito do pacote, e o Zenna reserva todos de uma vez.
+Em contratos [Pré-pagos](/contratos/sessoes-pre-pagas), a série **precisa** ter data final ou número de sessões — porque cada sessão da série consome um crédito do pacote, e o Zenna reserva todos de uma vez.
 :::
 
 ## Sessões com borda tracejada

@@ -3,8 +3,8 @@
 ## Editar um contrato
 
 1. Abra a ficha do paciente, aba **Contrato** (ou o menu **Contratos**).
-2. Clique no contrato e depois em editar.
-3. Altere valores, nome do plano, datas ou a política de faltas e clique em **Salvar Contrato**.
+2. No cartão do contrato, clique no botão de editar (lápis).
+3. Na janela **Editar Contrato**, altere valores, nome do plano, datas ou a política de faltas e clique em **Salvar**.
 
 O cartão de cada contrato mostra se ele está valendo: **"✓ Pode agendar"** ou **"✗ Bloqueado"** (por limite de sessões ou falta de créditos), e as **"Sessões restantes"** nos pacotes pré-pagos.
 
