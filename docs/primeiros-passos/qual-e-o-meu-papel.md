@@ -24,7 +24,8 @@ Olhe o **rodapé do menu lateral**: abaixo do seu nome aparece o papel no ambien
 
 | O que | Proprietário | Administrador | Psicólogo | Secretaria |
 |---|:-:|:-:|:-:|:-:|
-| Menu Assinatura: plano, compra de créditos; encerrar a clínica | ✅ | — | — | — |
+| Ver o plano da clínica (menu Assinatura) | ✅ | ✅ | — | — |
+| Contratar ou trocar o plano, comprar créditos, encerrar a clínica | ✅ | — | — | — |
 | Membros, convites, dados da clínica, salas | ✅ | ✅ | — | — |
 | Agenda | de todos | de todos | só a própria | de todos |
 | Cadastro de pacientes | todos | todos | só os seus | todos |

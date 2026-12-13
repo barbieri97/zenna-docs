@@ -54,7 +54,7 @@ Se marcou **Também atendo pacientes nesta clínica** ao criar a clínica, você
 
 ## Assinatura da clínica
 
-Só você vê o menu **Assinatura** da clínica. A fatura sai em nome da clínica (razão social, CNPJ e e-mail de cobrança). Veja [Plano, créditos e consumo de IA](/clinica/plano-e-creditos).
+Você e os administradores veem o plano em **Assinatura**, mas só você contrata, troca ou cancela o plano e compra créditos. A fatura sai em nome da clínica (razão social, CNPJ e e-mail de cobrança). Veja [Plano, créditos e consumo de IA](/clinica/plano-e-creditos).
 
 ![Assinatura da clínica](/img/clinica/proprietario/assinatura.png)
 

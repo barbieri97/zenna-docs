@@ -1,6 +1,6 @@
 # Plano, créditos e consumo de IA da clínica
 
-A clínica tem **a própria assinatura**, separada do consultório pessoal de cada membro. Só o **proprietário** vê o menu **Assinatura** da clínica e contrata, troca, cancela e compra créditos.
+A clínica tem **a própria assinatura**, separada do consultório pessoal de cada membro. O **proprietário** e o **administrador** veem o plano em **Assinatura**; só o **proprietário** contrata, troca, cancela e compra créditos. Psicólogo e secretaria não veem a página.
 
 ![Assinatura da clínica vista pelo proprietário](/img/clinica/proprietario/assinatura.png)
 
