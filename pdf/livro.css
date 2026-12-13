@@ -1,0 +1,258 @@
+/* Zenna — Guia da Clínica · estilos de impressão (WeasyPrint)
+   Paleta do app: sage #4e7262 · cream #faf8f4 · charcoal #2c2c2c · gold #c9a84c · alert #c0533a */
+
+@font-face { font-family: "DM Sans"; font-weight: 400; src: url(fonts/dm-sans-latin-400-normal.woff); }
+@font-face { font-family: "DM Sans"; font-weight: 400; font-style: italic; src: url(fonts/dm-sans-latin-400-italic.woff); }
+@font-face { font-family: "DM Sans"; font-weight: 500; src: url(fonts/dm-sans-latin-500-normal.woff); }
+@font-face { font-family: "DM Sans"; font-weight: 600; src: url(fonts/dm-sans-latin-600-normal.woff); }
+@font-face { font-family: "DM Sans"; font-weight: 700; src: url(fonts/dm-sans-latin-700-normal.woff); }
+@font-face { font-family: "Playfair Display"; font-weight: 600; src: url(fonts/playfair-display-latin-600-normal.woff); }
+@font-face { font-family: "Playfair Display"; font-weight: 700; src: url(fonts/playfair-display-latin-700-normal.woff); }
+@font-face { font-family: "Playfair Display"; font-weight: 400; font-style: italic; src: url(fonts/playfair-display-latin-400-italic.woff); }
+
+:root {
+  --sage: #4e7262;
+  --sage-esc: #3d5c4e;
+  --sage-claro: #e6eee9;
+  --creme: #faf8f4;
+  --creme-2: #f5f0e8;
+  --linha: #ddd8ce;
+  --texto: #2c2c2c;
+  --suave: #6b6b63;
+  --ouro: #a8873a;
+  --ouro-claro: #f8f1de;
+  --alerta: #a34430;
+  --alerta-claro: #f8e9e4;
+  --info: #3f6a86;
+  --info-claro: #e7f0f6;
+}
+
+/* ---------------- Páginas ---------------- */
+@page {
+  size: A4;
+  margin: 24mm 20mm 22mm 22mm;
+  @top-left {
+    content: string(capitulo);
+    font: 500 7.5pt "DM Sans"; color: var(--suave);
+    letter-spacing: .04em; text-transform: uppercase;
+    border-bottom: .4pt solid var(--linha); padding-bottom: 2mm; vertical-align: bottom;
+  }
+  @top-right {
+    content: string(secao);
+    font: 400 7.5pt "DM Sans"; color: var(--suave);
+    border-bottom: .4pt solid var(--linha); padding-bottom: 2mm; vertical-align: bottom;
+  }
+  @bottom-right {
+    content: counter(page);
+    font: 600 8.5pt "DM Sans"; color: var(--sage);
+  }
+  @bottom-left {
+    content: "Zenna · Guia da Clínica";
+    font: 400 7pt "DM Sans"; color: #a09a8e;
+  }
+}
+@page capa { margin: 0; @top-left { content: none } @top-right { content: none } @bottom-right { content: none } @bottom-left { content: none } }
+@page abertura { @top-left { content: none; border: 0 } @top-right { content: none; border: 0 } }
+@page front { @top-left { content: none; border: 0 } @top-right { content: none; border: 0 } @bottom-left { content: none } }
+
+html { font-family: "DM Sans", "DejaVu Sans", sans-serif; font-size: 9.6pt; line-height: 1.55; color: var(--texto); }
+body { margin: 0; }
+
+/* ---------------- Capa ---------------- */
+.capa {
+  page: capa;
+  height: 297mm; width: 210mm; box-sizing: border-box;
+  background: var(--sage-esc);
+  background-image: linear-gradient(160deg, #4e7262 0%, #3d5c4e 55%, #2f4a3e 100%);
+  color: var(--creme);
+  padding: 26mm 24mm 22mm;
+  position: relative;
+  break-after: page;
+}
+.capa-topo { display: flex; align-items: center; }
+.capa-logo {
+  width: 15mm; height: 15mm; border-radius: 3.5mm; background: var(--creme); color: var(--sage-esc);
+  font: 700 26pt "Playfair Display"; text-align: center; line-height: 15mm; display: inline-block;
+}
+.capa-marca { display: inline-block; margin: 0 0 0 5mm; font: 500 11pt "DM Sans"; letter-spacing: .08em; text-transform: uppercase; vertical-align: middle; }
+.capa-meio { position: absolute; top: 95mm; left: 24mm; right: 24mm; }
+.capa-sobre { font: 500 11pt "DM Sans"; letter-spacing: .25em; text-transform: uppercase; color: #e8c97a; margin: 0 0 4mm; }
+.capa-titulo { font: 700 52pt/1.05 "Playfair Display"; margin: 0; color: #fff; bookmark-level: none; }
+.capa-filete { width: 30mm; height: 1.2mm; background: #c9a84c; margin: 9mm 0 8mm; }
+.capa-sub { font: 400 14pt/1.5 "DM Sans"; max-width: 135mm; color: #eef2ef; margin: 0; }
+.capa-base { position: absolute; bottom: 22mm; left: 24mm; right: 24mm; border-top: .6pt solid rgba(250,248,244,.35); padding-top: 5mm; font-size: 9.5pt; color: #dfe7e2; }
+.capa-base p { margin: 0 0 1.5mm; }
+.capa-edicao { font-weight: 600; color: #fff; }
+
+/* ---------------- Folha de rosto ---------------- */
+.front { page: front; break-before: page; }
+.rosto { text-align: center; padding-top: 40mm; }
+.rosto-marca { font: 500 9pt "DM Sans"; letter-spacing: .2em; text-transform: uppercase; color: var(--sage); }
+.rosto-titulo { font: 700 34pt "Playfair Display"; color: var(--sage-esc); margin: 6mm 0 4mm; bookmark-level: none; }
+.rosto-sub { font-size: 11pt; color: var(--suave); }
+.rosto-meio { height: 95mm; }
+.rosto-ficha { text-align: left; border-top: .5pt solid var(--linha); padding-top: 5mm; font-size: 8.5pt; color: var(--suave); }
+.rosto-ficha p { margin: 0 0 2mm; }
+
+/* ---------------- Títulos ---------------- */
+h1, h2, h3, h4, h5 { break-after: avoid; }
+.extra-titulo {
+  font: 700 24pt/1.2 "Playfair Display"; color: var(--sage-esc); margin: 0 0 8mm;
+  string-set: capitulo content(), secao "";
+  bookmark-level: 1; bookmark-label: content();
+}
+.extra { break-before: page; }
+.extra .cap-rotulo { margin-bottom: 1mm; }
+
+.capitulo { page: abertura; break-before: page; break-after: page; }
+.abertura { padding-top: 18mm; }
+.cap-rotulo { font: 600 10pt "DM Sans"; letter-spacing: .22em; text-transform: uppercase; color: var(--ouro); margin: 0 0 3mm; }
+.cap-titulo {
+  font: 700 34pt/1.1 "Playfair Display"; color: var(--sage-esc); margin: 0;
+  string-set: capitulo "Cap. " attr(data-num) " · " content();
+  bookmark-level: 1; bookmark-label: attr(data-num) ". " content();
+}
+.cap-filete { width: 24mm; height: 1mm; background: var(--sage); margin: 7mm 0 8mm; }
+.cap-intro { font: 400 12pt/1.65 "DM Sans"; color: #3a3a34; margin: 0 0 5mm; }
+.cap-publico { font-size: 9.5pt; color: var(--suave); background: var(--creme-2); padding: 3mm 4mm; border-radius: 2mm; margin: 0 0 9mm; }
+.neste-capitulo { border: .6pt solid var(--linha); border-radius: 2.5mm; padding: 5mm 6mm 3mm; background: #fff; }
+.nc-titulo { font: 600 8.5pt "DM Sans"; letter-spacing: .18em; text-transform: uppercase; color: var(--sage); margin: 0 0 3mm; }
+.neste-capitulo ol { list-style: none; padding: 0; margin: 0; }
+.neste-capitulo li { margin: 0 0 1.6mm; font-size: 10pt; }
+
+.secao > h2 {
+  font: 700 17pt/1.25 "Playfair Display"; color: var(--sage-esc);
+  margin: 0 0 5mm; padding-top: 2mm;
+  string-set: secao attr(data-titulo);
+  bookmark-level: 2; bookmark-label: content();
+}
+.secao { margin-top: 12mm; }
+.capitulo + .secao { margin-top: 0; }
+.secao > h2 .num { color: var(--ouro); margin-right: 2mm; }
+h3 {
+  font: 700 12pt/1.3 "DM Sans"; color: var(--sage-esc); margin: 7mm 0 2.5mm;
+  bookmark-level: 3; bookmark-label: content();
+}
+h3 .num { color: var(--sage); font-weight: 600; margin-right: 1.5mm; }
+h4 { font: 600 10.5pt "DM Sans"; color: var(--texto); margin: 5mm 0 2mm; bookmark-level: none; }
+h5 { font: 600 9.6pt "DM Sans"; margin: 4mm 0 1.5mm; bookmark-level: none; }
+.extra h3 { bookmark-level: 2; }
+
+/* ---------------- Texto ---------------- */
+p { margin: 0 0 2.6mm; orphans: 2; widows: 2; }
+strong { font-weight: 600; color: #1f1f1c; }
+em { font-style: italic; }
+ul, ol { margin: 0 0 3mm; padding-left: 6mm; }
+li { margin: 0 0 1.2mm; }
+li > ul, li > ol { margin-top: 1.2mm; }
+ol > li::marker { color: var(--sage); font-weight: 600; }
+ul > li::marker { color: var(--sage); }
+code { font-family: "DejaVu Sans Mono", monospace; font-size: 8.5pt; background: var(--creme-2); padding: .3mm 1.2mm; border-radius: 1mm; }
+a { color: var(--sage-esc); text-decoration: none; }
+a.xref { color: var(--sage-esc); border-bottom: .4pt dotted var(--sage); }
+a.xref::after { content: " (p. " target-counter(attr(href url), page) ")"; color: var(--suave); font-size: .86em; font-weight: 400; border: 0; }
+.fora { font-style: italic; }
+.papel {
+  display: inline-block; padding: .4mm 3mm; border-radius: 10mm; font-size: 8pt; font-weight: 600;
+  background: var(--sage-claro); color: var(--sage-esc); margin-bottom: 2mm;
+}
+
+/* ---------------- Figuras ---------------- */
+figure { margin: 4mm 0 5mm; break-inside: avoid; text-align: center; }
+figure img {
+  max-width: 100%; max-height: 205mm; border: .5pt solid var(--linha); border-radius: 1.5mm;
+  box-shadow: 0 1mm 3mm rgba(0,0,0,.06);
+}
+figcaption { font-size: 8pt; color: var(--suave); margin-top: 2mm; text-align: center; }
+figcaption .rotulo, caption .rotulo { font-weight: 600; color: var(--sage-esc); }
+.fig-row { text-align: center; break-inside: avoid; margin: 4mm 0; }
+.fig-row > figure { display: inline-block; width: 48%; margin: 0 .8%; vertical-align: top; }
+.fig-row > figure img { max-height: 150mm; }
+.fig-row > img { display: inline-block; max-width: 45%; max-height: 110mm; margin: 0 1.5%; border: .5pt solid var(--linha); border-radius: 1.5mm; vertical-align: top; }
+
+/* ---------------- Tabelas ---------------- */
+table { width: 100%; border-collapse: collapse; margin: 2mm 0 5mm; font-size: 8.6pt; line-height: 1.45; }
+table.larga { font-size: 8pt; }
+caption { caption-side: top; text-align: left; font-size: 8pt; color: var(--suave); padding: 0 0 1.5mm; }
+thead { display: table-header-group; }
+th { background: var(--sage); color: #fff; font-weight: 600; text-align: left; padding: 1.8mm 2.2mm; border: .4pt solid var(--sage); }
+th strong { color: #fff; }
+td { padding: 1.6mm 2.2mm; border: .4pt solid var(--linha); vertical-align: top; }
+tbody tr:nth-child(even) td { background: #faf8f4; }
+tr { break-inside: avoid; }
+th[style*="center"], td[style*="center"] { text-align: center; }
+
+/* ---------------- Caixas ---------------- */
+.box {
+  border-left: 1.4mm solid var(--sage); background: var(--sage-claro);
+  border-radius: 0 2mm 2mm 0; padding: 3mm 4.5mm 1mm; margin: 4mm 0 5mm; break-inside: avoid;
+}
+.box-titulo { font-weight: 700; font-size: 9pt; margin: 0 0 1.5mm; color: var(--sage-esc); }
+.box-titulo::before { font-weight: 700; margin-right: 1.5mm; }
+.box-tip .box-titulo::before { content: "DICA ·"; }
+.box-info { border-color: var(--info); background: var(--info-claro); }
+.box-info .box-titulo { color: var(--info); }
+.box-info .box-titulo::before { content: "INFO ·"; }
+.box-warning { border-color: #c9a84c; background: var(--ouro-claro); }
+.box-warning .box-titulo { color: #7d6320; }
+.box-warning .box-titulo::before { content: "ATENÇÃO ·"; }
+.box-danger { border-color: var(--alerta); background: var(--alerta-claro); }
+.box-danger .box-titulo { color: var(--alerta); }
+.box-danger .box-titulo::before { content: "CUIDADO ·"; }
+.box-details { border-color: #8a8478; background: var(--creme-2); }
+.box-details .box-titulo { color: #4a463e; }
+.box-details .box-titulo::before { content: "SAIBA MAIS ·"; }
+.box ul, .box ol { margin-bottom: 2mm; }
+.box table { font-size: 8pt; }
+.box td { background: rgba(255,255,255,.6) !important; }
+
+.box-video { border-color: #2f4a3e; background: #eef3f0; padding: 3.5mm 4.5mm; break-inside: avoid; display: table; width: 100%; box-sizing: border-box; }
+.video-qr { display: table-cell; width: 27mm; vertical-align: middle; }
+.video-txt { display: table-cell; vertical-align: middle; }
+.box-video .box-titulo::before { content: "▶"; }
+.video-qr img { width: 22mm; height: 22mm; display: block; }
+.video-txt p { margin: 0 0 1mm; font-size: 8.8pt; }
+.video-url { font-weight: 600; font-size: 8.5pt !important; }
+
+/* ---------------- Sumário e listas ---------------- */
+.toc-lista { list-style: none; padding: 0; margin: 0; }
+.toc-lista ul { list-style: none; padding: 0 0 0 9mm; margin: 1mm 0 3mm; }
+.toc-lista li { margin: 0 0 1.1mm; }
+a.toc { color: var(--texto); }
+a.toc::after { content: leader(". ") target-counter(attr(href url), page); color: var(--suave); }
+.toc-cap { margin-top: 3.5mm !important; break-inside: avoid-page; }
+.toc-cap > a.toc { font-weight: 700; color: var(--sage-esc); font-size: 10.5pt; }
+.toc-cap > a.toc .num { display: inline-block; width: 9mm; color: var(--ouro); }
+.toc-cap ul .num { display: inline-block; width: 11mm; color: var(--sage); font-weight: 500; }
+.toc-extra > a.toc { font-weight: 600; color: var(--sage-esc); }
+.toc-sep { margin-top: 5mm !important; }
+.neste-capitulo a.toc .num { display: inline-block; width: 11mm; color: var(--sage); font-weight: 600; }
+.lista-itens li { font-size: 8.8pt; }
+.num-larga { display: inline-block; width: 22mm; color: var(--sage-esc); font-weight: 600; }
+
+/* ---------------- Apêndices ---------------- */
+#apendice-a table td:first-child, #apendice-a table th:first-child { width: 7mm; text-align: center; font-size: 11pt; color: var(--sage); }
+#apendice-a h3 { bookmark-level: none; }
+.verbete { margin: 0 0 3mm; text-align: justify; }
+.verbete > strong:first-child { color: var(--sage-esc); }
+#apendice-b a.xref::after { content: " (p. " target-counter(attr(href url), page) ")"; }
+
+/* ---------------- Índice remissivo ---------------- */
+.indice { break-before: page; }
+.indice-nota { font-size: 8.5pt; color: var(--suave); }
+.indice-colunas { columns: 2; column-gap: 9mm; font-size: 8.8pt; }
+.indice-letra { font: 700 13pt "Playfair Display"; color: var(--sage); margin: 3mm 0 1mm; break-after: avoid; }
+.indice-item { margin: 0 0 1mm; padding-left: 4mm; text-indent: -4mm; }
+.indice-item a { color: var(--texto); }
+.ix-ref::after { content: target-counter(attr(href url), page); }
+.ix-ref.principal::after { font-weight: 700; }
+
+.ok { color: var(--sage); font-family: "DejaVu Sans"; font-weight: 700; }
+.nao { color: var(--alerta); font-family: "DejaVu Sans"; font-weight: 700; }
+
+.tab-legenda { font-size: 8pt; color: var(--suave); margin: 3mm 0 1.5mm; break-after: avoid; }
+.tab-legenda .rotulo { font-weight: 600; color: var(--sage-esc); }
+table { break-before: avoid; }
+
+th .ok, th .nao { color: #fff; }
+.box.padrao .box-titulo::before { content: none; }
