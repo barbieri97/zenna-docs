@@ -22,6 +22,10 @@ Clique em **Apagar** e confirme.
 Ao apagar uma cobrança, as sessões que estavam vinculadas a ela são liberadas e **podem entrar em uma nova cobrança** depois. Nenhuma sessão é perdida.
 :::
 
+::: tip Na clínica
+O PDF e o e-mail de cobrança saem com a identidade **da clínica** (nome, cor, telefone e e-mail de contato). O profissional continua aparecendo como autor, com nome e CRP. A secretaria também baixa e envia cobranças: são documentos administrativos.
+:::
+
 ## Veja também
 
 - [Criar uma cobrança](/financas/nova-cobranca)

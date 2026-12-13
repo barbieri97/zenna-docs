@@ -1,6 +1,12 @@
 # Dashboard
 
-O Dashboard é a primeira tela que você vê ao entrar no Zenna. Ele resume o seu mês e o seu dia em um só lugar.
+O Dashboard é a primeira tela que você vê ao entrar no Zenna. No consultório pessoal, ele resume o seu mês e o seu dia em um só lugar.
+
+![Dashboard do consultório pessoal](/img/pessoal/dashboard.png)
+
+::: tip Na clínica
+Numa clínica, o Dashboard é o **painel de indicadores da clínica**, com números de pacientes, atendimentos, ocupação e financeiro. Veja [Painel de indicadores](/clinica/painel).
+:::
 
 ## Os quatro cartões do mês
 

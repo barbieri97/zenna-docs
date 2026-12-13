@@ -4,7 +4,7 @@ Defina, por contrato, **o que cobrar quando o paciente falta**. Assim a cobranç
 
 ## As três opções
 
-Ao criar ou editar um contrato, abra a seção **Política de falta (no-show)** e escolha em **"O que cobrar em caso de falta?"**:
+Ao criar um contrato, abra **Opções avançadas** e escolha em **"O que cobrar em caso de falta?"** (ao editar, o campo aparece direto no formulário):
 
 | Opção | O que acontece |
 |---|---|
@@ -14,13 +14,17 @@ Ao criar ou editar um contrato, abra a seção **Política de falta (no-show)** 
 
 ## Como a falta é cobrada
 
-1. Quando o paciente não comparece, marque a sessão como **Falta** na agenda.
+1. Quando o paciente não comparece, marque a sessão como **Falta** na agenda (você pode escrever um motivo).
 2. A falta **não gera cobrança na hora** — ela fica registrada.
 3. Na próxima vez que você **gerar um débito** do contrato, as faltas ainda não cobradas entram automaticamente, calculadas conforme a política.
 
 ::: tip Deixe a política combinada por escrito
 Use o campo de **Observações** do contrato para registrar o que foi combinado com o paciente sobre faltas e cancelamentos.
 :::
+
+## Cancelamento em cima da hora
+
+Se você configurou um prazo de cancelamento nas [regras de agendamento](/configuracoes/regras-de-agendamento), o cancelamento feito dentro do prazo pode **contar como falta**, pelo valor desta política. Contrato que não cobra falta (e não é pré-pago) não é afetado.
 
 ## Veja também
 

@@ -24,6 +24,7 @@ Digite **/** em qualquer linha para abrir o menu de inserção rápida, com trê
 
 - **Dados do paciente** — insere Nome, CPF, Idade ou Data de nascimento do paciente do documento
 - **Meus dados** — insere seu nome, CRP, telefone ou e-mail
+- **Dados da clínica** — na clínica, insere nome, CNPJ, endereço, telefone ou e-mail da clínica
 - **Inteligência artificial** — as ações do [assistente de IA](/documentos/assistente-ia)
 
 ## Inserir imagens

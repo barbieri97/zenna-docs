@@ -64,3 +64,26 @@
 .VPHero .name {
   font-family: 'Playfair Display', Georgia, serif;
 }
+
+/* Capturas de tela e vídeos dos tutoriais */
+.vp-doc img {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  margin: 12px 0;
+}
+.vp-doc video {
+  width: 100%;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  margin: 12px 0;
+  background: #000;
+}
+.vp-doc .papel {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.8em;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
+}

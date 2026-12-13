@@ -33,8 +33,19 @@ Ao editar ou apagar uma sessão que faz parte de uma série recorrente, o Zenna 
 Se a sessão tiver evolução ou notas privadas registradas, o Zenna avisa que **apagar remove esses registros permanentemente** e pede uma segunda confirmação. Na dúvida, prefira mudar o status para **Cancelada** em vez de apagar.
 :::
 
+## Cancelar uma sessão
+
+1. Abra a sessão.
+2. Clique no status **Cancelada**.
+
+A sessão continua na agenda, marcada como cancelada. Se houver [regra de cancelamento](/configuracoes/regras-de-agendamento) e o cancelamento for em cima da hora, o Zenna abre a janela **Cancelar sessão**, pede um **Motivo** e oferece duas opções: **Cancelar e cobrar como falta** ou **Cancelar sem cobrar**.
+
+::: tip Na clínica
+Na clínica, todo cancelamento pede um **Motivo** (obrigatório). A sessão cancelada não pode mais ser reagendada, concluída nem marcada como falta. Veja [Agenda da clínica](/clinica/agenda-da-clinica#cancelar-com-motivo).
+:::
+
 ::: tip Pacotes pré-pagos devolvem o crédito
-Ao cancelar ou apagar uma sessão de um contrato de [Sessões Pré-pagas](/contratos/sessoes-pre-pagas), o crédito volta para o saldo do pacote.
+Ao cancelar ou apagar uma sessão de um contrato [Pré-pago](/contratos/sessoes-pre-pagas), o crédito volta para o saldo do pacote (exceto no cancelamento tardio cobrado como falta).
 :::
 
 ## Veja também

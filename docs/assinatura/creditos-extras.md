@@ -12,13 +12,20 @@ Se os créditos do mês acabarem antes da renovação:
 
 1. Abra **Assinatura**.
 2. Na seção **Comprar créditos extras**, escolha um dos pacotes.
-3. Clique em **Comprar via PIX**.
-4. Pague pelo QR Code ou pelo código copia-e-cola.
+3. Clique em **Pagar com PIX** ou **Pagar com cartão**:
+   - **PIX** — abre a janela **Pagamento via PIX**; escaneie o QR Code ou clique em **Copiar** para usar o código copia-e-cola;
+   - **cartão** — o Zenna abre a fatura numa nova aba para você pagar.
 
-Os créditos são adicionados à sua conta **após a confirmação do pagamento**.
+Os créditos são adicionados **após a confirmação do pagamento** (aparece "Créditos adicionados!"). Créditos comprados não expiram.
+
+O saldo também aparece no **rodapé do menu lateral**, com o ícone de brilho ✨.
 
 ::: warning CPF necessário
 Assim como nos planos pagos, é preciso ter o **CPF** cadastrado no [perfil](/configuracoes/perfil) para comprar créditos.
+:::
+
+::: tip Na clínica
+Os créditos são da clínica e só o **proprietário** compra. Os outros membros que ficarem sem créditos veem a orientação de falar com a administração. Veja [Plano, créditos e consumo de IA da clínica](/clinica/plano-e-creditos).
 :::
 
 ## Veja também

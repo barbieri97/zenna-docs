@@ -1,5 +1,7 @@
 # Fluxo de caixa
 
+![Aba Fluxo de Caixa](/img/pessoal/fluxo-de-caixa.png)
+
 A aba **Fluxo de Caixa** registra todas as **receitas e despesas** do consultório — aluguel, materiais, supervisão, outras rendas. É daqui que saem os números do [Dashboard](/dashboard/) e do resumo mensal.
 
 ## Criar um lançamento
@@ -13,6 +15,8 @@ A aba **Fluxo de Caixa** registra todas as **receitas e despesas** do consultór
    - **Descrição**
 4. Se o valor se repete todo mês (aluguel, assinatura de sala), marque **Lançamento recorrente mensal**.
 5. Salve.
+
+![Janela Novo Lançamento](/img/pessoal/novo-lancamento-modal.png)
 
 ## Categorias
 
@@ -28,6 +32,12 @@ Alguns lançamentos o Zenna cria sozinho:
 ## Editar ou apagar
 
 Lançamentos manuais têm botões de editar e apagar. Ao apagar, o valor deixa de contar nos totais do mês.
+
+::: tip Na clínica
+- O fluxo de caixa da clínica é visto só pelo **proprietário** e pelo **administrador**.
+- O lançamento pode ter uma **Unidade** (quando a clínica tem mais de uma).
+- Os repasses registrados aos profissionais aparecem com a etiqueta **Repasse**; para removê-los, cancele o repasse na aba **Repasses**. Veja [Repasses](/clinica/repasses).
+:::
 
 ## Veja também
 

@@ -1,30 +1,31 @@
 # Contrato Por Sessão
 
-O tipo mais simples: cada sessão realizada tem um valor. É o tipo do **Plano Padrão**, criado automaticamente com todo paciente novo.
+O tipo mais simples: cada sessão realizada tem um valor. No cadastro do paciente ele aparece como **Por sessão**.
 
 ## Como configurar
 
-Ao [criar o contrato](/contratos/), escolha o tipo **Por Sessão** e defina o **Valor por Sessão**. Se quiser cobrar faltas, configure também a [política de faltas](/contratos/politica-de-faltas).
+Escolha o tipo **Por sessão** no [cadastro do paciente](/pacientes/cadastrar) (ou em **Novo Contrato**) e defina o **Valor por sessão (R$)**. Se quiser cobrar faltas, configure também a [política de faltas](/contratos/politica-de-faltas) em **Opções avançadas**.
 
 ## Como a cobrança funciona
 
-Há dois jeitos, dependendo do contrato:
-
-### Cobrança automática (é assim no Plano Padrão)
-
-Toda vez que uma sessão é marcada como **Realizada**, o Zenna cria na hora uma cobrança daquela sessão, com vencimento na data do atendimento. Você só precisa [registrar o pagamento](/financas/registrar-pagamento) quando receber.
-
-### Cobrança acumulada (gerar débito manualmente)
-
-Você deixa as sessões realizadas se acumularem e, quando quiser cobrar (por exemplo, no fim do mês):
+Concluir a sessão **não** gera cobrança. As sessões realizadas ficam acumuladas, esperando você cobrar. Quando quiser (depois de cada sessão, toda semana ou no fim do mês):
 
 1. Abra a ficha do paciente, aba **Débitos**.
 2. Clique em **Gerar Débito**.
-3. O Zenna lista as **sessões realizadas ainda não cobradas** — marque as que entram na cobrança. Faltas com política de cobrança já vêm incluídas.
-4. Confirme. A cobrança é criada com o total (valor por sessão × sessões escolhidas).
+3. Escolha o **Contrato**. O Zenna lista as **sessões realizadas ainda não cobradas** em **Sessões a incluir no débito** — marque as que entram. Faltas com política de cobrança já vêm incluídas ("Falta — incluída automaticamente").
+4. Confira o **Valor (R$)** calculado (valor por sessão × sessões escolhidas + faltas) e o vencimento.
+5. Confirme.
+
+![Gerar Débito com as sessões marcadas](/img/pessoal/gerar-debito-preenchido.png)
+
+Veja o passo a passo completo em [Criar uma cobrança](/financas/nova-cobranca).
 
 ::: tip Dica
-Use a cobrança automática para quem paga sessão a sessão, e a acumulada para quem prefere pagar tudo junto no fim do mês.
+Quem paga sessão a sessão: gere a cobrança logo depois de concluir cada sessão. Quem prefere pagar tudo junto: gere uma vez por mês, marcando todas as sessões do mês.
+:::
+
+::: warning "Nenhuma sessão para cobrar"
+Se aparecer "Não há sessões concluídas sem cobrança neste contrato", é porque nenhuma sessão foi marcada como **Realizada** ainda, ou todas já estão em alguma cobrança.
 :::
 
 ## Veja também

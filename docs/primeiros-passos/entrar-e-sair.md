@@ -6,7 +6,9 @@
 2. Digite seu **E-mail** e sua **Senha**.
 3. Clique em **Entrar**.
 
-Você será levado(a) direto ao [Dashboard](/dashboard/).
+![Tela de entrada do Zenna](/img/comum/login.png)
+
+Você será levado(a) ao [Dashboard](/dashboard/) do último ambiente em que trabalhou (o consultório pessoal ou uma clínica).
 
 ::: tip Esqueceu a senha?
 Clique em **Esqueceu a senha?** na tela de entrada. Veja o passo a passo em [Recuperar senha](/primeiros-passos/recuperar-senha).
@@ -14,8 +16,8 @@ Clique em **Esqueceu a senha?** na tela de entrada. Veja o passo a passo em [Rec
 
 ## Sair da sua conta
 
-1. Olhe para o rodapé do menu lateral, onde aparecem seu nome e sua foto.
-2. Clique no ícone de **porta** (ao passar o mouse, aparece "Sair").
+1. Olhe para o rodapé do menu lateral, onde aparecem seu nome e seu papel.
+2. Clique no ícone de **porta com seta** (ao passar o mouse, aparece "Sair").
 
 Você volta para a tela de entrada. Seus dados continuam salvos — é só entrar novamente quando quiser.
 
@@ -26,4 +28,5 @@ Ao lado do botão de sair há um botão para alternar entre o **tema claro** e o
 ## Veja também
 
 - [Recuperar senha](/primeiros-passos/recuperar-senha)
+- [Trocar de consultório ou clínica](/primeiros-passos/trocar-de-workspace)
 - [Conhecendo o Zenna](/primeiros-passos/conhecendo-o-zenna)

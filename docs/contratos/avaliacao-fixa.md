@@ -1,13 +1,13 @@
-# Contrato de Avaliação Fixa
+# Contrato de Avaliação Fixa (pacote ou avaliação)
 
 Um valor total fechado por um trabalho com número definido de sessões — ideal para **avaliações psicológicas**, psicodiagnósticos e processos com escopo certo.
 
 ## Como configurar
 
-Ao [criar o contrato](/contratos/), escolha o tipo **Avaliação Fixa** e defina:
+No [cadastro do paciente](/pacientes/cadastrar), escolha **Pacote ou avaliação** (nas listas ele aparece como **Avaliação Fixa**) e defina:
 
-- **Valor Total (R$)** — o preço fechado do trabalho
-- **Nº de Sessões** — quantas sessões o processo terá. Deixe **0** para não limitar (pagamento único com sessões livres).
+- **Valor total (R$)** — o preço fechado do trabalho
+- **Nº de sessões** — quantas sessões o processo terá. Deixe **0** para não limitar (pagamento único com sessões livres).
 
 ## Como a cobrança funciona
 

@@ -15,15 +15,25 @@ Dentro do [editor](/documentos/editor), um assistente de escrita ajuda a lapidar
 
 1. **Selecione o trecho** que quer trabalhar (ou apenas deixe o cursor no parágrafo).
 2. Escolha a ação no menu que aparece sobre a seleção — ou digite **/** e procure no grupo **Inteligência artificial**.
-3. A janela **Sugestão da IA** mostra o **Texto original** e a **Sugestão** lado a lado.
+3. Uma janela mostra o **Texto original** e a **Sugestão** lado a lado.
 4. Decida: **Substituir texto** (aplica) ou **Descartar** (nada muda).
 
 ::: tip A palavra final é sempre sua
 Revise cada sugestão antes de aplicar. O assistente é um apoio de escrita — a responsabilidade técnica e ética do documento continua sendo do(a) psicólogo(a).
 :::
 
-::: warning Limite de uso
-O assistente tem um limite de usos por período, conforme seu plano. Ao atingi-lo, aparece a mensagem **"Limite de uso da IA atingido. Tente novamente mais tarde."** — aguarde um pouco ou veja [Créditos extras](/assinatura/creditos-extras). Se o serviço estiver sobrecarregado, tente novamente em alguns instantes.
+## Créditos de IA
+
+Cada uso do assistente consome **créditos de IA** do ambiente em que você está (cerca de 1 crédito a cada 1.000 palavras processadas, no mínimo 1 por ação). O saldo aparece no rodapé do menu lateral. O plano Free do consultório traz **50 créditos por mês**.
+
+| Mensagem | O que significa | O que fazer |
+|---|---|---|
+| **Créditos insuficientes** | O saldo do consultório acabou. | Clique em **Comprar créditos** ou faça upgrade do plano. Veja [Créditos extras](/assinatura/creditos-extras). |
+| **Créditos de IA esgotados** | *(Clínica)* A franquia de IA da clínica acabou. | Fale com a administração da clínica para comprar créditos. |
+| **Limite individual de IA esgotado** | *(Clínica)* Você atingiu o limite mensal que a administração definiu para você. | Fale com a administração para ajustar o seu limite. |
+
+::: tip Na clínica
+Os créditos são **da clínica** e servem a toda a equipe. A administração pode definir um limite mensal para cada pessoa; o rodapé do menu mostra "Seu limite: X de Y". A secretaria não usa a IA. Veja [Plano, créditos e consumo de IA da clínica](/clinica/plano-e-creditos).
 :::
 
 ## Veja também
